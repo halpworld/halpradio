@@ -248,7 +248,7 @@ Releases made after v0.8.1 also carry a Sigstore signature for `checksums.txt` a
 
 ### Method 5: Go Install
 
-If you have Go 1.26.10+ installed (older Go versions download the required toolchain automatically unless `GOTOOLCHAIN=local` is set):
+If you have Go 1.26.12+ installed (older Go versions download the required toolchain automatically unless `GOTOOLCHAIN=local` is set):
 
 ```bash
 go install github.com/halpworld/halpradio@latest
