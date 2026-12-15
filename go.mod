@@ -1,6 +1,6 @@
 module github.com/halpworld/halpradio
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/atotto/clipboard v0.1.4
